@@ -18,10 +18,9 @@ function CertificateItem({ title, detail }: CertificateItemProps) {
 }
 
 const certificates = [
-  { title: "Information Processing", detail: "Craftsman • 2022/12" },
-  { title: "TOEIC", detail: "Scored 980 • 2023/03" },
-  { title: "JLPT", detail: "N3 • 2024/01" },
-  { title: "Network Advisor", detail: "Grade 2 • 2024/07" },
+  { title: "정보처리기사", detail: "Engineer Information Processing" },
+  { title: "네트워크관리사 2급", detail: "Network Administrator Grade 2" },
+  { title: "PC정비사 2급", detail: "PC Maintenance Engineer Grade 2" },
 ];
 
 export default function Certificates() {

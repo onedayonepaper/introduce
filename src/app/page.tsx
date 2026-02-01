@@ -3,7 +3,6 @@ import IntroSection from "@/components/IntroSection";
 import InfoGrid from "@/components/InfoGrid";
 import ContactsSection from "@/components/ContactsSection";
 import TechStack from "@/components/TechStack";
-import Languages from "@/components/Languages";
 import Certificates from "@/components/Certificates";
 import Footer from "@/components/Footer";
 
@@ -23,7 +22,6 @@ export default function Home() {
             <InfoGrid />
             <ContactsSection />
             <TechStack />
-            <Languages />
             <Certificates />
           </main>
         </div>
