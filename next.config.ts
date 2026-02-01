@@ -1,13 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: 'export',
+  basePath: '/introduce',
   images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'skillicons.dev',
-      },
-    ],
+    unoptimized: true,
   },
 };
 
